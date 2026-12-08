@@ -1,0 +1,17 @@
+[project]
+name = "arabic-dialect-identification"
+version = "2.0.0"
+description = "Classify Arabic text as MSA, Hijazi, Najdi or Egyptian, explain the decision and convert dialect text to MSA"
+requires-python = ">=3.10"
+dependencies = ["streamlit>=1.38", "scikit-learn>=1.3", "pandas>=2.0", "numpy>=1.24", "joblib>=1.3"]
+
+[tool.setuptools]
+packages = ["dialect_id"]
+
+[tool.setuptools.package-data]
+dialect_id = ["msa_lexicon.csv"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+pythonpath = ["."]
